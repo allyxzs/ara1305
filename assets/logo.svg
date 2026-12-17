@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="ARA 1305 Cultural Heritage Curator logo">
+  <rect width="256" height="256" rx="52" fill="#171106"/>
+  <path d="M58 216 L58 108 A70 70 0 0 1 198 108 L198 216" fill="rgba(212,167,44,0.12)" stroke="#d4a72c" stroke-width="8"/>
+  <circle cx="128" cy="86" r="17" fill="#f5d67b"/>
+  <path d="M128 103 L96 168 M128 103 L160 168" stroke="rgba(245,214,123,0.55)" stroke-width="6" stroke-linecap="round"/>
+  <rect x="86" y="150" width="84" height="46" rx="7" fill="rgba(212,167,44,0.22)" stroke="#d4a72c" stroke-width="6"/>
+  <path d="M98 168 L158 168 M106 183 L150 183" stroke="#f5d67b" stroke-width="6" stroke-linecap="round"/>
+  <rect x="42" y="210" width="172" height="12" rx="6" fill="#6b5320"/>
+  <circle cx="212" cy="52" r="8" fill="#f87171"/>
+</svg>
